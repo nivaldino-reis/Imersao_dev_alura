@@ -1,6 +1,6 @@
 [
   {
-    "nome": "TypeScript",
+    "nome": "TypeScriptt",
     "descricao": "Superset do JavaScript que adiciona tipagem estática opcional, melhorando a manutenibilidade e escalabilidade do código.",
     "data_criacao": "2012",
     "link": "https://www.typescriptlang.org/",
@@ -300,4 +300,5 @@
       "Ferramenta"
     ]
   }
+
 ]
